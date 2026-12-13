@@ -26,6 +26,8 @@ juce_add_plugin(KreoTimeShift
     COPY_PLUGIN_AFTER_BUILD TRUE
 )
 
+juce_generate_juce_header(KreoTimeShift)
+
 target_sources(KreoTimeShift PRIVATE
     Source/PluginProcessor.cpp
     Source/PluginProcessor.h
